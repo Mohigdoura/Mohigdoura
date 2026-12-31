@@ -1,62 +1,34 @@
-# Hi 👋, I'm Mohieddine Gdoura
-### Computer Science Student | Flutter Developer
+# Mohieddine Gdoura
 
----
+I'm a Flutter developer and a third-year computer science student at the Faculty of Science of Monastir, Tunisia. I build mobile apps and games on my own, from the first screen to the Google Play release.
 
-## 🚀 About Me
-- 🎓 2nd Year Computer Science Student at **Faculty of Science of Monastir (FSM)**
-- 📱 **Flutter Developer** specializing in production-ready, real-time mobile applications.
-- ☁️ Extensive experience with **Firebase** ecosystem & local/relational alternatives.
-- 💰 Skilled in mobile monetization (**AdMob** & **RevenueCat**).
-- 🧠 Actively interested in **Hackathons**, FinTech, and real-time systems.
+## Projects
 
----
+### [Loup Garou](https://play.google.com/store/apps/details?id=com.mohi.loup_garou)
 
-## 🛠️ Tech Stack
+A Werewolf party game on Google Play with more than 30,000 downloads.
 
-### 📱 Mobile & State Management
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-02569B?style=flat&logo=flutter&logoColor=white) 
+- Play around a table with one phone, or online with friends. Online matches run on Firebase Cloud Functions and Realtime Database.
+- More than 20 roles, in English, French and Arabic.
+- Ads with AdMob, and purchases and subscriptions with RevenueCat.
 
-### ☁️ Cloud & Backend
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat&logo=firebase&logoColor=black)
+### [One Bullet](https://gdoura.com)
 
-### 💵 Monetization
-![AdMob](https://img.shields.io/badge/AdMob-34A853?style=flat&logo=googleadmob&logoColor=white)
-![RevenueCat](https://img.shields.io/badge/RevenueCat-FF4B4B?style=flat&logo=revenuecat&logoColor=white)
+An arcade shooter where your only bullet keeps bouncing until you catch it. Built with Flutter and Flame, with an online leaderboard. You can play a round in the browser.
 
-### 💻 Languages & Tools
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+### Delivery apps
 
----
+Three connected apps for [customers](https://github.com/Mohigdoura/Delivery-App-users), [restaurants](https://github.com/Mohigdoura/Delivery-App-restaurants) and [drivers](https://github.com/Mohigdoura/Delivery-App-drivers), built with Riverpod, Firebase and Google Maps. They were previously published on Google Play.
 
-## 📱 Featured Projects
+### Personal projects
 
-### 🐺 Loup Garou — Werewolf Party Game
-[![Get it on Google Play](https://img.shields.io/badge/Google_Play-20k+_Installs-green?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.mohi.loup_garou)
+- **Barbershop:** find a barber in Tunisia and book without an account. Flutter and Supabase.
+- **Bookreader:** an offline EPUB reader for Android and Linux that syncs books and reading progress between devices.
 
-- **Production App:** Full Flutter implementation of the classic social deduction game, published on Google Play.
-- **Retention & Gamification:** Designed a daily reward system featuring a 7-day streak cycle, coin economy, and animated UI overlays.
-- **Monetization:** Successfully monetized via Google AdMob (interstitial & rewarded ads) and RevenueCat (coin IAPs + monthly/yearly subscriptions purchase).
-- **Localization & CI/CD:** Fully localized in French and Arabic; features seamless Over-The-Air (OTA) updates using Shorebird.
+## Tech
 
-### 🍔 Multi-App Delivery Ecosystem
-- **Ecosystem Scale:** Engineered and deployed a 3-app architecture (Client, Restaurant, and Driver apps) to the Google Play Store mimicking Uber Eats mechanics.
-- **State Management:** Architected the entire multi-app codebase utilizing Riverpod for highly decoupled, clean, and testable code.
-- **Live Logistics:** Integrated Google Maps API to facilitate live driver routing and instantaneous order status synchronization.
+Flutter, Dart, Riverpod, Flame, Firebase, Supabase, SQL, AdMob, RevenueCat, Git
 
-### 💰 Financial Tracker
-- **Analytics:** Built an intuitive income and expense tracking system featuring comprehensive category-based analytics.
-- **Cloud Sync:** Implemented real-time data persistence and multi-device synchronization via Firebase.
+## Contact
 
----
-
-## 📫 Contact
-- 📧 **Email:** [gdouramohieddine2005@email.com](mailto:gdouramohieddine2005@email.com)  
-- 💼 **LinkedIn:** [linkedin.com/in/mohieddine-gdoura-570a12278](https://www.linkedin.com/in/mohieddine-gdoura-570a12278/)
+[gdoura.com](https://gdoura.com) · [gdouramohieddine2005@gmail.com](mailto:gdouramohieddine2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohieddine-gdoura-570a12278/)
